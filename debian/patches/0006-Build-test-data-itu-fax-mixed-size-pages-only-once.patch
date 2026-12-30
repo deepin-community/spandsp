@@ -1,0 +1,21 @@
+From: Tianyu Chen <sweetyfish@deepin.org>
+Date: Wed, 30 Dec 2026 15:27:58 +0800
+Subject: Build test-data/itu/fax mixed-size pages only once
+
+---
+ test-data/itu/fax/Makefile.am | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/test-data/itu/fax/Makefile.am b/test-data/itu/fax/Makefile.am
+index 47b868d..77b0c7f 100644
+--- a/test-data/itu/fax/Makefile.am
++++ b/test-data/itu/fax/Makefile.am
+@@ -145,7 +145,7 @@ itutests.tif: ${ITU_TEST_PAGES_G3}
+ dithered.tif: generate_dithered_tif$(EXEEXT)
+ 	./generate_dithered_tif$(EXEEXT)
+ 
+-${MIXED_SIZE_PAGES}: generate_sized_pages$(EXEEXT)
++${MIXED_SIZE_PAGES} &: generate_sized_pages$(EXEEXT)
+ 	./generate_sized_pages$(EXEEXT)
+ 
+ mixed_size_pages.tif: ${MIXED_SIZE_PAGES}
