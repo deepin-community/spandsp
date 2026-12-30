@@ -3,3 +3,4 @@
 0003-Fix-a-potential-format-string-issue.patch
 0004-Remove-tests-related-to-lenna-colour.tif.patch
 0005-use_provided_libdir
+0006-Build-test-data-itu-fax-mixed-size-pages-only-once.patch
